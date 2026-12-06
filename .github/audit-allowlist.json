@@ -7,12 +7,6 @@
       "reason": "inside the Prisma CLI (db push at boot), never fed user input; fixed in Prisma 7 (major upgrade, planned)",
       "review": "2026-12-15"
     },
-    "GHSA-jrc7-96c5-q579": {
-      "package": "maplibre-gl",
-      "severity": "critical",
-      "reason": "client-side map renderer, our tiles/styles only; fix needs maplibre-gl 6 (major upgrade, planned)",
-      "review": "2026-12-15"
-    },
     "GHSA-p6gq-j5cr-w38f": {
       "package": "nodemailer",
       "severity": "high",
@@ -65,6 +59,12 @@
       "package": "sharp",
       "severity": "high",
       "reason": "resizes photos uploaded by the admin only; fix needs sharp 0.35 (breaking, planned)",
+      "review": "2026-12-15"
+    },
+    "GHSA-7589-6fvf-x4pw": {
+      "package": "effect",
+      "severity": "high",
+      "reason": "inside the Prisma CLI (db push at boot), never fed user input; fixed in Prisma 7 (major upgrade, planned)",
       "review": "2026-12-15"
     }
   }
